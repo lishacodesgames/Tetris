@@ -12,7 +12,7 @@
 		// chat
 		"chat.agent.enabled": false,
 		"chat.commandCenter.enabled": false,
-		"chat.notifyWindowOnConfirmation": false,
+		"chat.notifyWindowOnConfirmation": "off",
 		"github.copilot.enable": {
 			"*": false,
 			"plaintext": false,
